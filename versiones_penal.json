@@ -85,13 +85,18 @@
     }
   ],
   "conformidad": {
-    "version": "3.5.0",
-    "url": "https://github.com/Gebape/herramientas-gbp/releases/download/conformidad-3.5.0/Conformidades.exe",
-    "sha256": "1c7a6fb14b313baa7c10d54ca38cd35102ee01f3127603649243665d9477595d",
-    "guia_url": "https://github.com/Gebape/herramientas-gbp/releases/download/conformidad-3.5.0/Guia_Conformidades.pdf",
-    "guia_sha256": "bbfb92c5e8f12f9642dd7737ef8c439b4d0fd8e2b41d809fdff28ccb9cdf2daa",
+    "version": "3.8.2",
+    "url": "https://github.com/Gebape/herramientas-gbp/releases/download/conformidad-3.8.2/Conformidades.exe",
+    "sha256": "5e26575e61e980ef5d20f621b1008bae4b79dc75e516592e45fd191a927b3167",
+    "guia_url": "https://github.com/Gebape/herramientas-gbp/releases/download/conformidad-3.8.2/Guia_Conformidades.pdf",
+    "guia_sha256": "eaaeba3a5fa1643dec271caa6d9a66ac2209d723dddd368f51d899763213a98a",
     "pagina": "https://github.com/Gebape/herramientas-gbp/releases",
     "historial": [
+      {
+        "version": "3.8.2",
+        "fecha": "2026-11-15",
+        "notas": "Reúne las versiones 3.6 a 3.8, no publicadas por separado por ser cambios menores. Nuevo menú Mis textos para personalizar los textos fijos de la sentencia en castellano y en catalán, con propuesta de traducción. Citas legales solo entre comillas. Estadillo SIRAJ con el procedimiento de la sentencia y opción de obtener hoja resumen y estadillo a la vez. Mejoras en la versión web y correcciones."
+      },
       {
         "version": "3.5.0",
         "fecha": "2026-11-11",
