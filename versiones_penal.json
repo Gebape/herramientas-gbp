@@ -27,8 +27,8 @@
       "nombre": "Ejecución penal",
       "descripcion": "Analiza la hoja histórico-penal del SIRAJ y redacta autos de suspensión, revocación y responsabilidad personal subsidiaria, con el informe de cancelabilidad de cada antecedente.",
       "color": "#801B2A",
-      "archivo": "",
-      "guia": ""
+      "archivo": "EjecucionPenal.exe",
+      "guia": "Guia_EjecucionPenal.pdf"
     },
     {
       "clave": "prision",
@@ -170,13 +170,18 @@
     ]
   },
   "ejecucion": {
-    "version": "2.4.1",
-    "url": "https://github.com/Gebape/herramientas-gbp/releases/download/ejecucion-2.4.1/EjecucionPenal.exe",
-    "sha256": "d5f84a4f46cc7c38fb1543d12fca1588b1d3b5a6378ea6bb6956e308ada736c2",
-    "guia_url": "https://github.com/Gebape/herramientas-gbp/releases/download/ejecucion-2.4.1/Guia_EjecucionPenal.pdf",
-    "guia_sha256": "",
+    "version": "2.6.0",
+    "url": "https://github.com/Gebape/herramientas-gbp/releases/download/ejecucion-2.6.0/EjecucionPenal.exe",
+    "sha256": "b910872af6c4769b3bc2528a5e12864709b3a0c7b75f6af5e4406b2e001a74a7",
+    "guia_url": "https://github.com/Gebape/herramientas-gbp/releases/download/ejecucion-2.6.0/Guia_EjecucionPenal.pdf",
+    "guia_sha256": "63174ea0ace0878d1469ec347dc150c4a635a53a198f23c32ad0451c30172f93",
     "pagina": "https://github.com/Gebape/herramientas-gbp/releases",
     "historial": [
+      {
+        "version": "2.6.0",
+        "fecha": "2026-12-30",
+        "notas": "Interfaz mejorada"
+      },
       {
         "version": "2.4.1",
         "fecha": "2026-12-06",
