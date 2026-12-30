@@ -27,7 +27,7 @@
       "nombre": "Ejecución penal",
       "descripcion": "Analiza la hoja histórico-penal del SIRAJ y redacta autos de suspensión, revocación y responsabilidad personal subsidiaria, con el informe de cancelabilidad de cada antecedente.",
       "color": "#801B2A",
-      "archivo": "EjecucionPenal.exe",
+      "archivo": "",
       "guia": ""
     },
     {
