@@ -171,10 +171,10 @@
   },
   "ejecucion": {
     "version": "2.6.0",
-    "url": "https://github.com/Gebape/herramientas-gbp/releases/download/ejecucion-2.6.0/EjecucionPenal.exe",
-    "sha256": "b910872af6c4769b3bc2528a5e12864709b3a0c7b75f6af5e4406b2e001a74a7",
-    "guia_url": "https://github.com/Gebape/herramientas-gbp/releases/download/ejecucion-2.6.0/Guia_EjecucionPenal.pdf",
-    "guia_sha256": "63174ea0ace0878d1469ec347dc150c4a635a53a198f23c32ad0451c30172f93",
+    "url": "https://github.com/Gebape/herramientas-gbp/releases/download/ejecucion2.6.0/EjecucionPenal.exe",
+    "sha256": "sha256:4bbe1368421f037f80969faad423032fe7d2e26b819ae6533444d7794099527b",
+    "guia_url": "https://github.com/Gebape/herramientas-gbp/releases/download/ejecucion2.6.0/Guia_EjecucionPenal.pdf",
+    "guia_sha256": "b3c68a1982fe1a88cfa9da93e25e43dd8d0c15af7d60ec0496443922bc752b41",
     "pagina": "https://github.com/Gebape/herramientas-gbp/releases",
     "historial": [
       {
